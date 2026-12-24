@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "calendar-ai-mcp"
-version = "1.0.11"
+version = "1.0.12"
 readme = "README.md"
 description = "Calendar Ai MCP server. Tools: create event, find free slot, calculate duration. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-calendar-ai-mcp = "server:main"
-calendar_ai_mcp = "server:main"
+calendar-ai-mcp = "calendar_ai_mcp.server:main"
+calendar_ai_mcp = "calendar_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["calendar_ai_mcp"]

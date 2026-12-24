@@ -4,7 +4,7 @@ import urllib.error as _meter_urlerr
 Calendar AI MCP Server — Schedule management tools."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json
 import time
